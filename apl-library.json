@@ -1,0 +1,20 @@
+{
+  "name": "savepagenow",
+  "package": "savepagenow",
+  "version": "1.0.0",
+  "title": "مكتبة savepagenow — مكتبة savepagenow للغة APL للغة APL",
+  "description": "مكتبة savepagenow للغة APL. كلمات عربية للغة APL تلف حزمة savepagenow.",
+  "entry": "savepagenow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "savepagenow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "savepagenow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-savepagenow"
+}
