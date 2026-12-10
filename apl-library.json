@@ -3,7 +3,7 @@
  "package": "savepagenow",
  "version": "1.0.0",
  "title": "مكتبة savepagenow للغة APL",
- "description": "مكتبة savepagenow للغة APL. كلمات عربية للغة APL تلف حزمة savepagenow.",
+ "description": "أرشفة صفحات الويب في archive.org بأسماء عربية: الالتقاط والكاش.",
  "entry": "savepagenow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
